@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-i18n="title.cutegit">CuteGit - amadeonesi</title>
+    <link rel="stylesheet" href="../src/style.css">
+    <script src="../src/language.js" defer></script>
+    <script src="../src/theme.js" defer></script>
+</head>
+<body>
+    <main class="container cutegit-page">
+        <h1>CuteGit</h1>
+        <img class="cutegit-page-logo" src="../src/cutegit.svg" alt="Logo de CuteGit">
+        <a class="fix" href="../index.html" aria-label="Volver al inicio" data-i18n-aria-label="common.backHome">
+            <div class="back">&larr;</div>
+        </a>
+        <p data-i18n="cutegit.tagline">Un cliente Git nativo para Cutefish.</p>
+
+        <p data-i18n="cutegit.description">CuteGit es un cliente Git para escritorio, inspirado en el flujo de trabajo de GitHub Desktop y construido con cutefish-toolkit. Es una aplicacion nativa en C++20 para Wayland: no usa Electron y el panel web de GitHub es opcional.</p>
+
+        <a href="https://github.com/amadeonesi/cutegit" class="full-width" target="_blank" rel="noopener noreferrer">
+            <div class="tableview">
+                <img src="../src/github.png" alt="">
+                <p>GitHub</p>
+            </div>
+        </a>
+        <a href="https://github.com/amadeonesi/cutegit/releases/latest" class="full-width" target="_blank" rel="noopener noreferrer">
+            <div class="tableview">
+                <img src="../src/file.png" alt="">
+                <p data-i18n="cutegit.downloads">Descargas</p>
+            </div>
+        </a>
+
+        <section>
+            <h2 data-i18n="cutegit.features">Funciones</h2>
+            <ul class="cutegit-features">
+                <li data-i18n="cutegit.feature1">Abrir repositorios locales, clonar uno existente o crear uno nuevo.</li>
+                <li data-i18n="cutegit.feature2">Revisar archivos modificados y sus diferencias; preparar y quitar cambios del staging.</li>
+                <li data-i18n="cutegit.feature3">Escribir el resumen y la descripcion de un commit y guardarlo en la rama actual.</li>
+                <li data-i18n="cutegit.feature4">Consultar el historial y los cambios de cada commit.</li>
+                <li data-i18n="cutegit.feature5">Cambiar o crear ramas, y hacer fetch, pull y push.</li>
+                <li data-i18n="cutegit.feature6">Configurar el remoto origin y administrar varias cuentas de GitHub.</li>
+                <li data-i18n="cutegit.feature7">Buscar repositorios de GitHub y clonarlos desde la aplicacion.</li>
+                <li data-i18n="cutegit.feature8">Consultar repositorios recientes y volver al ultimo abierto.</li>
+                <li data-i18n="cutegit.feature9">Usar un panel opcional de GitHub integrado, con controles de navegacion.</li>
+                <li data-i18n="cutegit.feature10">Seguir los temas claro y oscuro de Cutefish.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2 data-i18n="cutegit.build">Compilar</h2>
+            <p data-i18n="cutegit.buildIntro">Instala cutefish-toolkit y prepara las dependencias con el script del proyecto. En Debian 13:</p>
+            <pre class="build-block"><code>scripts/setup-toolchain.sh
+scripts/build.sh
+cutegit</code></pre>
+            <p data-i18n="cutegit.package">Para crear un paquete instalable, ejecuta scripts/package-deb.sh. El paquete se genera en dist/.</p>
+            <p data-i18n="cutegit.runtime">La aplicacion abre una ventana Wayland y se ejecuta en una sesion Cutefish. El panel web integrado requiere el paquete WebKit opcional; sin el, el enlace abre GitHub en el navegador.</p>
+        </section>
+
+        <p class="muted" data-i18n="cutegit.disclaimer">CuteGit es independiente y no esta afiliado ni respaldado por GitHub. Licencia BSD-3-Clause.</p>
+    </main>
+</body>
+</html>

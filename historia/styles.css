@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Lekton:ital,wght@0,400;0,700;1,400&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+/* Estilo simple con acentos frios */
+
+:root {
+    --bg-color: #ffffff;
+    --card-bg: #ffffff;
+    --text-main: #111111;
+    --text-muted: #555555;
+    --border-color: #dce7e6;
+    --accent: #28666a;
+    --accent-soft: #eff6f5;
+}
+
+:root[data-theme="dark"] {
+    --bg-color: #111415;
+    --card-bg: #171b1c;
+    --text-main: #edf4f3;
+    --text-muted: #aab5b4;
+    --border-color: #344142;
+    --accent: #75aeb1;
+    --accent-soft: #1d292a;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Lekton", sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+/* Barra de navegacion superior fija y limpia */
+.nav {
+    background-color: var(--card-bg);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 12px 20px;
+}
+
+.nav-content {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.logo {
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    letter-spacing: 0;
+}
+
+.nav-links a {
+    color: var(--text-main);
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+    color: var(--accent);
+}
+
+.history-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 12px;
+    padding: 6px 10px;
+    border: 1px solid var(--border-color);
+    color: var(--accent);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.history-back:hover {
+    background: var(--accent-soft);
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Secciones y tarjetas estructuradas con puros divs */
+.section {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    padding: 26px;
+    margin-bottom: 16px;
+}
+
+.header-section {
+    text-align: center;
+    background-color: transparent;
+    color: var(--text-main);
+    border: 0;
+}
+
+.tag {
+    background-color: var(--accent-soft);
+    color: var(--accent);
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0;
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.header-section h1 {
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: 0;
+}
+
+.subtitle {
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.question-box {
+    background-color: var(--card-bg);
+    padding: 15px;
+    border-radius: 0;
+    text-align: left;
+    font-size: 0.95rem;
+    border: 1px solid var(--border-color);
+}
+
+.sec-number {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0;
+    color: var(--accent);
+    display: block;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    letter-spacing: 0;
+}
+
+/* Grids y tarjetas internas */
+.grid {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    border-radius: 0;
+    flex: 1;
+    min-width: 240px;
+}
+
+.full-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    border-radius: 0;
+}
+
+.card h3 {
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-size: 1.05rem;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Cajas de imagenes y destacados */
+.img-box {
+    margin-top: 20px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    padding: 15px;
+    border-radius: 0;
+}
+
+.img-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.caption {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.notice-box {
+    background-color: var(--accent-soft);
+    border: 1px solid var(--border-color);
+    border-left: 1px solid var(--accent);
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 0;
+}
+
+.notice-box h3 {
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.source-list p {
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+
+.source-list p:last-child {
+    margin-bottom: 0;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: var(--card-bg);
+    color: var(--text-main);
+    border-top: 1px solid var(--border-color);
+    font-size: 0.85rem;
+}
+
+/* Boton de cambio de tema */
+.theme-toggle {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 3000;
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    background: var(--card-bg);
+    color: var(--text-main);
+    font: 20px/1 sans-serif;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16);
+}
+
+.theme-toggle:hover {
+    background: var(--accent-soft);
+}
+
+/* Media Queries moviles */
+@media (max-width: 768px) {
+    .header-section h1 {
+        font-size: 2.2rem;
+    }
+    .nav-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .nav-links a {
+        margin-left: 0;
+        margin-right: 12px;
+        font-size: 12px;
+    }
+}

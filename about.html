@@ -1,6 +1,7 @@
 <html>
     <head>
-        <title>amadeonesi - sobre mi</title>
+        <meta charset="UTF-8">
+        <title data-i18n="title.about">amadeonesi - sobre mi</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
 
         <meta name="mobile-web-app-capable" content="yes">
@@ -10,20 +11,21 @@
         <link rel="manifest" href="manifest.json">
 
         <link rel="stylesheet" href="./src/style.css">
+        <script src="./src/language.js" defer></script>
+        <script src="./src/theme.js" defer></script>
     </head>
     <body>
         <div class="container">
-            <h1>sobre mi</h1>
-            <a class="fix" href="./index.html">
+            <h1 data-i18n="about.heading">sobre mi</h1>
+            <a class="fix" href="./index.html" aria-label="Volver al inicio" data-i18n-aria-label="common.backHome">
             <div class="back">&larr;</div>
             </a>
-            <p>Mi nombre es Amadeo Nesi, soy un enfermo obsesionado con la tecnologia obsoleta.</p>
-            <p style="color:#505050">NOTA: Cada tanto programo con agentes.</p>
+            <p data-i18n="about.bio">Mi nombre es Amadeo Nesi, soy un enfermo obsesionado con la tecnologia obsoleta.</p>
 
             <a href="mailto:amadeonesi@gmail.com" class="full-width">
                 <div class="tableview">
                 <img src="./src/mail.png">
-                <p>Correo</p>
+                <p data-i18n="about.email">Correo</p>
             </div>
             </a>
             <a href="https://github.com/amadeonesi" class="full-width">

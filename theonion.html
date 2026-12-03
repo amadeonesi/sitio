@@ -1,6 +1,7 @@
 <html>
     <head>
-        <title>amadeonesi - proyectos</title>
+        <meta charset="UTF-8">
+        <title data-i18n="title.onion">amadeonesi - The Onion</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
 
         <meta name="mobile-web-app-capable" content="yes">
@@ -10,11 +11,13 @@
         <link rel="manifest" href="manifest.json">
 
         <link rel="stylesheet" href="./src/style.css">
+        <script src="./src/language.js" defer></script>
+        <script src="./src/theme.js" defer></script>
     </head>
     <body>
         <div class="container">
-            <h1>the Onion</h1>
-            <a href="./index.html">
+            <h1 data-i18n="onion.heading">The Onion</h1>
+            <a href="./index.html" aria-label="Volver al inicio" data-i18n-aria-label="common.backHome">
             <div class="back">&larr;</div>
             </a>
             <div class="onion"><script src="//rss.bloople.net/?url=http%3A%2F%2Ftheonion.com%2Frss&showtitle=false&type=js"></script></div>

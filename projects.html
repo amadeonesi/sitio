@@ -1,6 +1,7 @@
 <html>
     <head>
-        <title>amadeonesi - proyectos</title>
+        <meta charset="UTF-8">
+        <title data-i18n="title.projects">amadeonesi - proyectos</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
 
         <meta name="mobile-web-app-capable" content="yes">
@@ -10,19 +11,27 @@
         <link rel="manifest" href="manifest.json">
 
         <link rel="stylesheet" href="./src/style.css">
+        <script src="./src/tiles.js" defer></script>
+        <script src="./src/language.js" defer></script>
+        <script src="./src/theme.js" defer></script>
     </head>
     <body>
         <div class="container">
-            <h1>proyectos</h1>
-            <a href="./index.html">
+            <h1 data-i18n="projects.heading">proyectos</h1>
+            <a href="./index.html" aria-label="Volver al inicio" data-i18n-aria-label="common.backHome">
             <div class="back">&larr;</div>
             </a>
-            <p>Mientras que no son muchos, tengo algunos proyectos interesantes </p>
+            <p data-i18n="projects.intro">Mientras que no son muchos, tengo algunos proyectos interesantes </p>
             
-            <p style="color:#505050">[!] Codigo parcialmente generado con IA</p>
             <a href="https://github.com/amadeonesi/pce-js-justemulator">
-                    <div class="tile-long" style="background-color: white;"><img src="./src/pce-js.png"><p style="text-shadow: 0px 0px 3px #000;">pce-js</p></div>
-                </a>
+                <div class="tile-long project-tile"><img src="./src/pce-js.png" alt=""><p>pce-js</p></div>
+            </a>
+            <a href="https://github.com/amadeonesi/cutegit" target="_blank" rel="noopener noreferrer">
+                <div class="tile-long project-tile"><img class="project-logo" src="./src/cutegit.svg" alt=""><p>cutegit</p></div>
+            </a>
+            <a href="https://github.com/amadeonesi/spofity" target="_blank" rel="noopener noreferrer">
+                <div class="tile-long project-tile"><img class="project-logo" src="https://raw.githubusercontent.com/amadeonesi/spofity/main/docs/spofity.png" alt=""><p>spofity</p></div>
+            </a>
 
             
         </div>
